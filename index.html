@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✨ FREEBIES ALERT · Temu Glow ✨</title>
+  <!-- Fancy fonts & sleek vibe -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free) for sleek icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #0b0d18 0%, #1a1f35 100%);
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* fancy animated glow blobs */
+    body::before {
+      content: '';
+      position: absolute;
+      width: 70vmax;
+      height: 70vmax;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 215, 0, 0.18), rgba(255, 105, 180, 0) 70%);
+      top: -20vh;
+      right: -10vw;
+      border-radius: 50%;
+      filter: blur(80px);
+      z-index: 0;
+    }
+
+    body::after {
+      content: '';
+      position: absolute;
+      width: 80vmax;
+      height: 80vmax;
+      background: radial-gradient(circle at 70% 80%, rgba(0, 255, 200, 0.12), rgba(0, 180, 255, 0) 70%);
+      bottom: -30vh;
+      left: -15vw;
+      border-radius: 50%;
+      filter: blur(90px);
+      z-index: 0;
+    }
+
+    .card {
+      position: relative;
+      z-index: 10;
+      max-width: 860px;
+      width: 100%;
+      background: rgba(12, 15, 28, 0.75);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 3.5rem;
+      padding: 3rem 2.5rem;
+      box-shadow: 0 40px 80px -20px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 215, 0, 0.15) inset, 0 0 30px rgba(255, 215, 0, 0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.01);
+      box-shadow: 0 45px 100px -15px #000, 0 0 0 1px rgba(255, 215, 0, 0.4) inset;
+    }
+
+    /* shiny badge */
+    .offer-tag {
+      display: inline-block;
+      background: linear-gradient(115deg, #FFD700, #FFB347, #FF69B4);
+      background-size: 200% auto;
+      color: #0b0d18;
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: 1.5px;
+      padding: 0.5rem 1.8rem;
+      border-radius: 40px;
+      text-transform: uppercase;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255,255,240,0.4);
+      box-shadow: 0 8px 18px -6px #FFD70080;
+      animation: shimmer 4s infinite linear;
+    }
+
+    @keyframes shimmer {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      line-height: 1.1;
+      background: linear-gradient(to right, #fff8e7, #ffe28c, #ffb7c5);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 1.2rem;
+      text-shadow: 0 2px 10px rgba(255,215,0,0.3);
+    }
+
+    .subhead {
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: #cdd4ff;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .subhead i {
+      color: #FFD966;
+      font-size: 2rem;
+    }
+
+    .emoji-burst {
+      font-size: 1.8rem;
+      filter: drop-shadow(0 0 6px gold);
+    }
+
+    .steps {
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 2.5rem;
+      padding: 2rem 2rem 1.8rem;
+      margin: 2.5rem 0;
+      border: 1px solid rgba(255, 215, 0, 0.15);
+      backdrop-filter: blur(8px);
+    }
+
+    .step-item {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .step-number {
+      width: 48px;
+      height: 48px;
+      background: rgba(255, 215, 0, 0.1);
+      border: 2px solid rgba(255, 215, 0, 0.6);
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.7rem;
+      color: #FFD966;
+      box-shadow: 0 0 15px #ffb34780;
+    }
+
+    .step-text {
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: #f0f3ff;
+    }
+
+    .step-text strong {
+      color: #ffe184;
+      font-weight: 700;
+    }
+
+    .secret-link-box {
+      background: rgba(255,255,255,0.02);
+      border-radius: 100px;
+      padding: 0.6rem 1.8rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 1rem;
+      border: 1px dashed #FFD966;
+      font-size: 1.25rem;
+      margin: 1.2rem 0 0.8rem;
+      backdrop-filter: blur(4px);
+      word-break: break-all;
+    }
+
+    .secret-link-box i {
+      color: gold;
+      font-size: 1.8rem;
+    }
+
+    .secret-link-box a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      border-bottom: 2px solid transparent;
+      transition: 0.2s;
+    }
+
+    .secret-link-box a:hover {
+      border-bottom-color: #FFD966;
+      color: #ffe68f;
+    }
+
+    .button-giant {
+      background: linear-gradient(135deg, #f0b202, #ff901b, #ff5e9c);
+      border: none;
+      color: #0d0f1c;
+      font-weight: 800;
+      font-size: 1.5rem;
+      padding: 1.4rem 2rem;
+      border-radius: 60px;
+      width: 100%;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      box-shadow: 0 20px 30px -8px #f0b20280, 0 0 30px #ffb347;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      transition: all 0.2s;
+      margin: 2.5rem 0 1.2rem;
+      cursor: pointer;
+    }
+
+    .button-giant i {
+      font-size: 2.2rem;
+      filter: drop-shadow(0 0 5px black);
+    }
+
+    .button-giant:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 30px 40px -8px #ffae42, 0 0 50px #ffcc66;
+      background: linear-gradient(135deg, #ffc107, #ff7b00, #ff4081);
+    }
+
+    .countdown {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      margin: 1.8rem 0 2rem;
+      color: #bcc6ff;
+      font-weight: 600;
+    }
+
+    .countdown-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .countdown-value {
+      font-size: 2.6rem;
+      font-weight: 800;
+      background: linear-gradient(145deg, #ffffff, #d3daff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      line-height: 1;
+      text-shadow: 0 0 25px #e3b3ff;
+    }
+
+    .countdown-label {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #a6b1e6;
+    }
+
+    .disclaimer {
+      color: #95a0cc;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border-top: 1px solid rgba(255,215,0,0.2);
+      padding-top: 1.8rem;
+      margin-top: 1.8rem;
+    }
+
+    .disclaimer i {
+      color: #ffc857;
+    }
+
+    /* Responsive */
+    @media (max-width: 550px) {
+      .card {
+        padding: 2rem 1.5rem;
+        border-radius: 2rem;
+      }
+      h1 {
+        font-size: 2.5rem;
+      }
+      .subhead {
+        font-size: 1.2rem;
+      }
+      .step-text {
+        font-size: 1rem;
+      }
+      .button-giant {
+        font-size: 1.2rem;
+        padding: 1.2rem;
+      }
+      .countdown {
+        gap: 1rem;
+      }
+      .countdown-value {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- fancy shiny badge -->
+    <div class="offer-tag">
+      <i class="fa-regular fa-gem" style="margin-right: 8px;"></i> FREE ITEMS ALERT!!! <i class="fa-regular fa-gem" style="margin-left: 8px;"></i>
+    </div>
+
+    <!-- main headline with flair -->
+    <h1>
+      🔥 FREEBIES GALORE! 🎁
+    </h1>
+    <div class="subhead">
+      <i class="fa-solid fa-face-grin-stars emoji-burst"></i>
+      <span>Hey guys 😎 heard about Temu? <br class="mobile-break"> This is your CHANCE to grab FREE items with ₦0!!! 😳🔥</span>
+      <i class="fa-solid fa-bolt emoji-burst"></i>
+    </div>
+
+    <!-- steps area (sleek) -->
+    <div class="steps">
+      <!-- step 1 -->
+      <div class="step-item">
+        <div class="step-number">1</div>
+        <div class="step-text">
+          <strong>Tap the secret link</strong> 🤫 <i class="fa-regular fa-hand-point-down" style="color:gold; margin-left: 6px;"></i>
+        </div>
+      </div>
+      <!-- hidden secret link fancy box -->
+      <div class="secret-link-box">
+        <i class="fa-solid fa-link"></i>
+        <a href="https://temu.com/u/q0BBQWKvz5NJFm" target="_blank" rel="noopener noreferrer">
+          temu.com/u/q0BBQWKvz5NJFm
+        </a>
+        <i class="fa-regular fa-copy" style="color: #aaa; cursor: pointer;" onclick="navigator.clipboard?.writeText('https://temu.com/u/q0BBQWKvz5NJFm')"></i>
+      </div>
+
+      <!-- step 2 -->
+      <div class="step-item">
+        <div class="step-number">2</div>
+        <div class="step-text">
+          <strong>Hit yellow Download</strong> 📲 (small app, just 15MB!) <span style="opacity:0.8;">→ then come back & click link AGAIN 👀</span>
+        </div>
+      </div>
+
+      <!-- step 3 -->
+      <div class="step-item">
+        <div class="step-number">3</div>
+        <div class="step-text">
+          <strong>Sign up quickly with Google ⚡</strong> Tap help button & pick ANY 4 items 🎧👕📱
+        </div>
+      </div>
+
+      <!-- big boom line -->
+      <div style="text-align: center; margin-top: 1.5rem; background: rgba(255,255,200,0.05); border-radius: 60px; padding: 0.8rem; border: 1px solid rgba(255,215,0,0.3);">
+        <span style="font-size: 1.7rem; margin-right: 5px;">🎉</span> 
+        <span style="font-weight: 700; background: linear-gradient(145deg,#ffe6a6,#ffb3ba); -webkit-background-clip: text; background-clip: text; color: transparent;">BOOM! You're on your way to getting FREE stuff!</span> 
+        <span style="font-size: 1.7rem; margin-left: 5px;">🎉</span>
+      </div>
+    </div>
+
+    <!-- giant CTA button — repeats the link  -->
+    <a href="https://temu.com/u/q0BBQWKvz5NJFm" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+      <div class="button-giant">
+        <i class="fa-solid fa-gift"></i> CLAIM YOUR 4 FREE ITEMS <i class="fa-solid fa-arrow-right-to-bracket"></i>
+      </div>
+    </a>
+
+    <!-- countdown timer (fancy static but matches "2 days") -->
+    <div class="countdown">
+      <div class="countdown-item">
+        <span class="countdown-value" id="days">02</span>
+        <span class="countdown-label">days</span>
+      </div>
+      <div class="countdown-item">
+        <span class="countdown-value" id="hours">23</span>
+        <span class="countdown-label">hours</span>
+      </div>
+      <div class="countdown-item">
+        <span class="countdown-value" id="minutes">59</span>
+        <span class="countdown-label">mins</span>
+      </div>
+      <div class="countdown-item">
+        <span class="countdown-value" id="seconds">59</span>
+        <span class="countdown-label">secs</span>
+      </div>
+    </div>
+
+    <!-- tiny caption -->
+    <div class="disclaimer">
+      <i class="fa-regular fa-clock"></i> ⏳ Hurry o! Offer ends in 2 days!! Don’t dull yourself 😭🔥
+      <i class="fa-regular fa-fire-flame-curved"></i>
+    </div>
+    
+    <!-- hidden micro countdown script (dynamic just for vibe) -->
+  </div>
+
+  <script>
+    (function() {
+      // set countdown to 2 days from now (sleek dynamic effect)
+      const twoDaysFromNow = new Date();
+      twoDaysFromNow.setDate(twoDaysFromNow.getDate() + 2);
+      twoDaysFromNow.setHours(23, 59, 59, 999); // make it look like end of 2nd day
+
+      function updateCountdown() {
+        const now = new Date();
+        const diff = twoDaysFromNow - now;
+
+        if (diff <= 0) {
+          document.getElementById('days').innerText = '00';
+          document.getElementById('hours').innerText = '00';
+          document.getElementById('minutes').innerText = '00';
+          document.getElementById('seconds').innerText = '00';
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (86400000)) / (3600000));
+        const minutes = Math.floor((diff % 3600000) / 60000);
+        const seconds = Math.floor((diff % 60000) / 1000);
+
+        document.getElementById('days').innerText = days < 10 ? '0' + days : days;
+        document.getElementById('hours').innerText = hours < 10 ? '0' + hours : hours;
+        document.getElementById('minutes').innerText = minutes < 10 ? '0' + minutes : minutes;
+        document.getElementById('seconds').innerText = seconds < 10 ? '0' + seconds : seconds;
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    })();
+  </script>
+  <!-- small extra flair: copy link feature (already inline) -->
+  <script>
+    (function attachCopy() {
+      const copyIcon = document.querySelector('.fa-copy');
+      if(copyIcon) {
+        copyIcon.addEventListener('click', function(e) {
+          e.preventDefault();
+          const text = 'https://temu.com/u/q0BBQWKvz5NJFm';
+          navigator.clipboard?.writeText(text).then(() => {
+            alert('✨ Secret link copied! Share the love 😎');
+          }).catch(() => alert('Press ⌘+C to copy'));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
